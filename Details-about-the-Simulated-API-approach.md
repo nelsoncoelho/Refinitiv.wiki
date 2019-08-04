@@ -7,6 +7,13 @@ Please note the following:
 * POST functions are used by adding content to the file.
 * Files are reset upon a restart of the program (just so it doesn't accumulate too many records over the time, can be removed easily), this is also valid for **Users**.
 
+# Approvals
+Was not a necessity, but in order to demonstrate that this data can also be added and viewed I added a table for it.
+
+Please note the following:
+* You are not able to change these records once added.
+* These will reset once the back-end is restarted to save space.
+
 # Users
 In order to avoid setting up a database to verify the project, users are manipulated through .json files as well.
 However the DatabaseContext has still been added just to verify how the transition would be made.
