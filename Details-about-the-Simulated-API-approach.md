@@ -6,6 +6,11 @@ Please note the following:
 * PUT functions are used by editing the file.
 * POST functions are used by adding content to the file.
 * Files are reset upon a restart of the program (just so it doesn't accumulate too many records over the time, can be removed easily), this is also valid for **Users**.
+* Authentication methods for an actual API have been included in the project as you will see commented, these include:
+   * Credentials
+   * Bear token
+   * API token
+* API functions for the GET, PUT and POST have been added and commented for demonstration.
 
 # Approvals
 Was not a necessity, but in order to demonstrate that this data can also be added and viewed I added a table for it.
